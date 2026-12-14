@@ -1,5 +1,7 @@
 # Finite-universe Yang–Mills with HEB-C
 
+> **December 14 external mathematics intake (candidate):** [Source-linked finite gauge tensor and exchange-sector controls](docs/EXTERNAL-GEOMETRY-20261214.md). Source-pinned transfer plan; existing acceptance unchanged.
+
 ## December 13, 2026 — reconciled finite acceptance and 4D research position
 
 **Finite-model internal acceptance remains PASS.** The original 3×4 periodic S₃ physical Hamiltonian at r=9 and seven-loop Wilson observable passed joined source/Schur/projector verification in [PR #350](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/350), [run #44845098209](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/44845098209). Its strict squared transition-weight floor is 17,074,763/10^12. Historical HOLD entries below are provenance, not current blockers. External human review remains separate; no finite certificate is changed.
