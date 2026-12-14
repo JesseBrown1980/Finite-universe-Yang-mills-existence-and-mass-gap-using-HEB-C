@@ -21,6 +21,5 @@ jobs:
           python3 -E -s -B native/ym/su2_wilson_parity.py | tee tight.hbp
           python3 -E -s -B -O native/ym/su2_wilson_parity.py > tight-opt.hbp
           cmp tight.hbp tight-opt.hbp
-          grep -E '^SU2_WILSON_PARITY\|.*\|PASS
- tight.hbp
+          grep -E '^SU2_WILSON_PARITY\|.*\|PASS$' tight.hbp
           test "$(grep -c '^SU2_STRIP_WEAK|' tight.hbp)" -eq 2
