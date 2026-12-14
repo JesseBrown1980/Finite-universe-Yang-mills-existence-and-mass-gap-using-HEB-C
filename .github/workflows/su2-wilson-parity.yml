@@ -1,0 +1,25 @@
+name: SU2 Wilson exchange parity and strip bounds
+on:
+  pull_request:
+    paths:
+      - 'native/ym/su2_wilson_parity.py'
+      - '.github/workflows/su2-wilson-parity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact exchange-sector inertia and cluster bounds
+        run: |
+          set -euo pipefail
+          python3 -E -s -B native/ym/su2_wilson_parity.py | tee tight.hbp
+          python3 -E -s -B -O native/ym/su2_wilson_parity.py > tight-opt.hbp
+          cmp tight.hbp tight-opt.hbp
+          grep -E '^SU2_WILSON_PARITY\|.*\|PASS$' tight.hbp
+          test "$(grep -c '^SU2_STRIP_WEAK|' tight.hbp)" -eq 2
