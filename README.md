@@ -1,5 +1,11 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## December 14, 2026 — companion research reconciliation
+
+The accepted finite-model Wilson result (#350) is unchanged. The historical SAT/model-counting lineage ([#299](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/299), [#302](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/302)) continues in the [P-NP laboratory](https://github.com/JesseBrown1980/P-NP#readme). The [December 9 CIPC116 checkpoint](https://github.com/JesseBrown1980/P-NP/blob/3011e11197bfeb55761536e81142b4644acd17cc/research/collective-coin/CIPC116-ADAPTIVE-BOUNDS-AND-FANIN.md) is historical: ordinary w48 has a complete independently reconstructed 303-digit count; CIPC256 has four exact fixed-weight branch integers, not a full weighted sum. These exact arithmetic methods do not prove a gauge-theory result or general P=NP.
+
+4D candidate #189 passed corrected CIPC153/CIPC154 replay; #205 passed source-bound CIPC166 repair and CIPC168 on its exact head. Integrated #206 verification remains active; no promotion of uniform coercivity, stationarity or continuum mass gap. See the [reconciliation ledger](https://github.com/JesseBrown1980/P-NP/blob/main/docs/RECONCILIATION_20261214.md). Historical drafts remain distinct from accepted #350.
+
 ## December 13, 2026 — reconciled finite acceptance and 4D research position
 
 **Finite-model internal acceptance remains PASS.** The original 3×4 periodic S₃ physical Hamiltonian at r=9 and seven-loop Wilson observable passed joined source/Schur/projector verification in [PR #350](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/350), [run #44845098209](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/44845098209). Its strict squared transition-weight floor is 17,074,763/10^12. Historical HOLD entries below are provenance, not current blockers. External human review remains separate; no finite certificate is changed.
