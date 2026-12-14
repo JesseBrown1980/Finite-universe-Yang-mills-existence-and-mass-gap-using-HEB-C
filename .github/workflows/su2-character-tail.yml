@@ -1,0 +1,30 @@
+name: SU2 single plaquette character tail
+on:
+  pull_request:
+    paths:
+      - 'native/ym/su2_character_tail.rs'
+      - '.github/workflows/su2-character-tail.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certificate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Integer interval inertia
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.81.0 --profile minimal --component clippy
+          rustc +1.81.0 --edition 2021 --test -C overflow-checks=on native/ym/su2_character_tail.rs -o /tmp/tail-test
+          /tmp/tail-test
+          rustup run 1.81.0 clippy-driver --edition 2021 -D warnings -D clippy::all -C overflow-checks=on native/ym/su2_character_tail.rs -o /tmp/tail-debug
+          rustc +1.81.0 --edition 2021 -O -C overflow-checks=on native/ym/su2_character_tail.rs -o /tmp/tail-release
+          /tmp/tail-debug > tail.hbp
+          /tmp/tail-release > tail-opt.hbp
+          cmp tail.hbp tail-opt.hbp
+          cat tail.hbp
+          grep -Fx 'SU2_TAIL|cutoff_twice_spin=12|basis=13|tail_floor=195|coupling_norm=1|gap_lower=3426287/1000000|gap_upper=3426289/1000000|scope=SINGLE_PLAQUET|PASS' tail.hbp
