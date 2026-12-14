@@ -119,3 +119,7 @@ The complete paginated open-PR inventory contains 111 entries. The historical Wi
 | [#121](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/121) | `main` | `9cd25878de027a7ffed43336d5988a442c8353f7` | Historical research — unique file and certificate review required |
 
 The remaining historical rows are preserved review obligations, not completed merges. No new numerical value for the accepted S3 model is introduced here. The 4D continuum gap is OPEN.
+
+## Administrative reconciliation, December 14
+
+After this pinned inventory, the operator authorized removal of historical PRs from the active merge queue. 110 historical PRs were closed with their original bodies, discussions, branches and commits retained. Their individual source/certificate review obligations remain exactly as recorded above; closure does not assert semantic supersession or merge. See [issue #361](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/issues/361). The #356 companion README update is incorporated in #360, and #356 is closed as superseded documentation. #350, #358 and #359 accepted mathematical results are unchanged. #360 must satisfy protected-branch checks.
