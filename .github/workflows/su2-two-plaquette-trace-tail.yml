@@ -1,0 +1,24 @@
+name: SU2 interacting two plaquette tail
+on:
+  pull_request:
+    paths:
+      - 'native/ym/su2_two_plaquette_trace_tail.py'
+      - '.github/workflows/su2-two-plaquette-trace-tail.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact Haar Gram and full operator inertia
+        run: |
+          set -euo pipefail
+          python3 -I -B native/ym/su2_two_plaquette_trace_tail.py | tee two.hbp
+          python3 -I -B -O native/ym/su2_two_plaquette_trace_tail.py > two-opt.hbp
+          cmp two.hbp two-opt.hbp
+          grep -Fx 'SU2_TWO|basis=55|cutoff_exterior=4|tail_floor=105/4|coupling_norm_le=4|gap_lower=5/2|gap_upper=43/10|t=1|PASS' two.hbp
