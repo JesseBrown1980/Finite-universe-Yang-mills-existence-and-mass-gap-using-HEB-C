@@ -73,7 +73,8 @@ def beta(m,l):
 
 @lru_cache(None)
 def moment(i,j,k):
-    return 2**(i+j+k)*sum((F(comb(k,2*l),2*l+1)*beta(i+k-2*l,l)*
+    req(min(i,j,k)>=0,"nonnegative moment exponents")
+    return (1<<(i+j+k))*sum((F(comb(k,2*l),2*l+1)*beta(i+k-2*l,l)*
                            beta(j+k-2*l,l) for l in range(k//2+1)),F(0))
 
 def action(t,magnetic=True):
