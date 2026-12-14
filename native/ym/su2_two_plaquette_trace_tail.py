@@ -1,12 +1,67 @@
 #!/usr/bin/env python3
 """Two coupled SU(2) plaquettes: exact trace polynomial Gram and full tail inertia."""
-from fractions import Fraction as F
 from functools import lru_cache
-from math import comb,prod,lcm
+from math import comb,prod,lcm,gcd
 
 def req(ok,msg):
     if not ok:
         raise ValueError(msg)
+
+
+class F:
+    """Reduced signed integer pair, with no floating-point conversion."""
+    __slots__=("numerator","denominator")
+
+    def __init__(self,n=0,d=1):
+        if isinstance(n,F):
+            req(d==1,"pair copy")
+            n,d=n.numerator,n.denominator
+        req(isinstance(n,int) and isinstance(d,int) and d!=0,"integer pair")
+        if d<0:
+            n,d=-n,-d
+        g=gcd(n,d)
+        self.numerator=n//g
+        self.denominator=d//g
+
+    def __add__(self,other):
+        o=F(other)
+        return F(self.numerator*o.denominator+o.numerator*self.denominator,
+                 self.denominator*o.denominator)
+
+    __radd__=__add__
+
+    def __neg__(self):
+        return F(-self.numerator,self.denominator)
+
+    def __sub__(self,other):
+        return self+-F(other)
+
+    def __rsub__(self,other):
+        return F(other)+-self
+
+    def __mul__(self,other):
+        o=F(other)
+        return F(self.numerator*o.numerator,self.denominator*o.denominator)
+
+    __rmul__=__mul__
+
+    def __eq__(self,other):
+        if not isinstance(other,(int,F)):
+            return False
+        o=F(other)
+        return (self.numerator,self.denominator)==(o.numerator,o.denominator)
+
+    def __bool__(self):
+        return self.numerator!=0
+
+    def __int__(self):
+        q,r=divmod(self.numerator,self.denominator)
+        req(r==0,"nonintegral conversion")
+        return q
+
+    def __str__(self):
+        return str(self.numerator) if self.denominator==1 else "%d/%d"%(self.numerator,self.denominator)
+
 
 @lru_cache(None)
 def beta(m,l):
