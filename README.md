@@ -1,5 +1,26 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## December 14, 2026 — continuous SU(2) fixed-graph spectral bridge (merged)
+
+**Separate from the original accepted finite S3 torus.** Continuous SU(2) is represented in its physical Haar Hilbert space; no finite subgroup replaces the group. [PR #358](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/358) and [PR #359](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/359) are merged to main.
+
+| Fixed-graph certificate | Rigorous enclosure / hosted status |
+|---|---|
+| Single open plaquette, electric coefficient 1, magnetic coefficient 2 | Infinite character Jacobi operator; gap (3.426287, 3.426289); [native Rust 1.81 PASS](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/49306193727) |
+| Two interacting open plaquettes, t=1 | Physical trace-polynomial basis, continuous Haar Gram, full omitted-sector coupling form and Schur tail; gap (3.3537, 3.3548); [exact integer-pair hosted PASS](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/49319528212) |
+
+The two-plaquette calculation retains 55 states with exterior twice-spin <=4, includes all permitted shared spins, and uses the exact 110-dimensional augmented inertia certificate, with Q electric floor 69/2. The first two energies lie in (3.3722,3.3723) and (6.726,6.727). The integer-only supporting gates passed. These bounds concern the full continuous Hilbert space of those fixed graphs, not only truncated matrices. They are not volume-uniform; no continuum existence or mass gap follows.
+
+Derivations and code: [single plaquette](docs/SU2-CHARACTER-TAIL-BRIDGE-2026-12-14.md), [two-plaquette physical basis](docs/SU2-TWO-PLAQUETTE-TAIL-2026-12-14.md), [trace-tail](docs/SU2-TWO-PLAQUETTE-TRACE-TAIL-2026-12-14.md), [exact coupling Gram](docs/SU2-TWO-PLAQUETTE-EXACT-COUPLING-2026-12-14.md). The original S3 acceptance is preserved; [PR consolidation register](docs/CONSOLIDATION-20261214.md) distinguishes the historical drafts requiring review from merged results. Existing atlas records retain their original S3 scope pending a separate continuous-group atlas update.
+
+## December 14, 2026 — companion research reconciliation
+
+The accepted finite-model Wilson result (#350) is unchanged. The historical SAT/model-counting lineage ([#299](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/299), [#302](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/302)) continues in the [P-NP laboratory](https://github.com/JesseBrown1980/P-NP#readme). The [December 9 CIPC116 checkpoint](https://github.com/JesseBrown1980/P-NP/blob/3011e11197bfeb55761536e81142b4644acd17cc/research/collective-coin/CIPC116-ADAPTIVE-BOUNDS-AND-FANIN.md) is historical: ordinary w48 has a complete independently reconstructed 303-digit count; CIPC256 has four exact fixed-weight branch integers, not a full weighted sum. These exact arithmetic methods do not prove a gauge-theory result or general P=NP.
+
+4D candidate #189 passed corrected CIPC153/CIPC154 replay; #205 passed source-bound CIPC166 repair and CIPC168 on its exact head. Integrated #206 verification remains active; no promotion of uniform coercivity, stationarity or continuum mass gap. See the [reconciliation ledger](https://github.com/JesseBrown1980/P-NP/blob/main/docs/RECONCILIATION_20261214.md). Historical drafts remain distinct from accepted #350.
+
+The December 14 administrative consolidation closed 110 historical PRs; their pinned heads and reopening criteria remain in the [register](docs/CONSOLIDATION-20261214.md) and [issue #361](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/issues/361). Closure is not proof acceptance or a claim that unique source files are merged. The continuous SU(2) fixed-graph certificates above remain separately scoped.
+
 ## December 13, 2026 — reconciled finite acceptance and 4D research position
 
 **Finite-model internal acceptance remains PASS.** The original 3×4 periodic S₃ physical Hamiltonian at r=9 and seven-loop Wilson observable passed joined source/Schur/projector verification in [PR #350](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/350), [run #44845098209](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/44845098209). Its strict squared transition-weight floor is 17,074,763/10^12. Historical HOLD entries below are provenance, not current blockers. External human review remains separate; no finite certificate is changed.
