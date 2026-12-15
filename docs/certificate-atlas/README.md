@@ -77,3 +77,7 @@ The [original eight-flat coupling analysis, research PR #271](https://github.com
 The committed `index.html` contains 12 precomputed 3D projections, clickable source points, and all 80 records. Camera switching is by labeled buttons rather than free dragging, preserving the repository's strict no-floating-point gate. `certificates.json` is the separate human-auditable record register. No external package is needed to open the graph. The standalone SVG remains visible in GitHub's README even in clients that cannot execute HTML.
 
 No GitHub Pages site has been configured for this repository; opening `index.html` in the GitHub code viewer will display source code by design.
+
+## Physical quantum frame bridge
+
+[Supplemental cross-repository evidence](NOTE-PHYSICAL-QUANTUM-FRAME-BRIDGE-20261215.md) — full fixed-graph SU2 real-time candidate; no finite spectrum changes or continuum promotion.
