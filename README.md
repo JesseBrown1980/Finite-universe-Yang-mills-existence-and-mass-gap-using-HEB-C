@@ -1,5 +1,9 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## December 15 — discrete frame spectral bridge (candidate)
+
+[Finite physical matrix frame bridge](docs/certificate-atlas/NOTE-DISCRETE-FRAME-SPECTRAL-BRIDGE-20261215.md): inherited finite S3 first-gap endpoints imply exact normalized resolvent-frame contraction <481/500 and a nonzero Wilson first-excitation contribution at every finite frame separation. This newly selected rational frame is not the original exponential transfer or real-time evolution; no new physical matrix assembly or uniform-volume claim. Companion CRT chart [PR #222](https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/222) merged after 20 workflows passed. Continuum remains OPEN.
+
 ## December 15, 2026 — reconciled finite and companion 4D research
 
 Original finite periodic 3×4 S₃ Wilson internal mathematical acceptance remains PASS ([PR #350](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/350)); external review remains separate. Continuous SU(2) fixed-graph certificates [#358](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/358), [#359](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/359) and [#362](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/362) are merged; [parity and strip verification](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/actions/runs/49339363618) passed. These are fixed-graph results, not a uniform-volume or continuum theorem.
