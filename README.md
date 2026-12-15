@@ -1,5 +1,9 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## Companion discrete quantum experiments — December 15, 2026
+
+The three-box Schrödinger and gauge-constrained freeze/replay experiments now have their own [Brown–Schrödinger matrix quantum tests repository](https://github.com/JesseBrown1980/Brown-Schr-dinger-matrix-quantum-tests). Both initial experiments replay exactly in the [hosted workflow](https://github.com/JesseBrown1980/Brown-Schr-dinger-matrix-quantum-tests/actions/runs/49568054260). They are finite quantum reference experiments, not new Yang–Mills mass-gap certificates. Original finite S3 acceptance and continuum status are unchanged.
+
 ## December 15 — discrete frame spectral bridge (candidate)
 
 [Finite physical matrix frame bridge](docs/certificate-atlas/NOTE-DISCRETE-FRAME-SPECTRAL-BRIDGE-20261215.md): inherited finite S3 first-gap endpoints imply exact normalized resolvent-frame contraction <481/500 and a nonzero Wilson first-excitation contribution at every finite frame separation. This newly selected rational frame is not the original exponential transfer or real-time evolution; no new physical matrix assembly or uniform-volume claim. Companion CRT chart [PR #222](https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/222) merged after 20 workflows passed. Continuum remains OPEN.
