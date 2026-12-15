@@ -1,5 +1,9 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## December 15 — physical quantum frame bridge (supplement)
+
+[Cross-repository evidence and scope](docs/certificate-atlas/NOTE-PHYSICAL-QUANTUM-FRAME-BRIDGE-20261215.md): accepted Gaussian joint matrix and seven-mode circuit; new full fixed-graph continuous SU(2) real-time replay candidate, with certified Taylor state error <=8271/10^12. No six-class physical embedding or continuum promotion. Hosted replay and independent review pending for physical candidate.
+
 ## December 15 — accepted Wilson supplemental certificates
 
 [Six source-linked acceptance records](docs/certificate-atlas/ACCEPTED-WILSON-SUPPLEMENT-20261215.json) register the corrected 32-cell/960-piece Hessian candidate census, radial CRT and reflection (#223, 20/20 PASS), complete conditional tensor (#225, 20/20 PASS), paired color integration and certified Gibbs error budget (#227, 21/21 PASS), and interacting adjacent pair (#228, 20/20 PASS). [Adjacent-pair hosted replay](https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49585078184) verifies original ordered Wilson geometry, 18 aligned-staple tests at two couplings and four weak-coupling rational complements (three noncollinear). The flat conditional shared deficit Y=beta(1-W)/2 is enclosed by [214285714283,214285714289]/10^12, versus independent-product [249999999999,250000000000]/10^12. These are fixed-complement and conditional certificates, not new finite spectral measurements. Independent frozen Hessian replay, general noncollinear production integration, actual Gibbs expectation, uniform coercivity and continuum gap remain OPEN. [4D live atlas](https://raw.githack.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/main/docs/certificate-atlas/index.html) · [Finite live atlas](https://raw.githack.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/main/docs/certificate-atlas/atlas-current-20261120.html).
