@@ -1,0 +1,17 @@
+# Discrete frame spectral bridge for the accepted finite S3 matrix
+2026-12-15. Candidate mathematical interpretation of the accepted fixed finite Hamiltonian, not a modification of its source or a continuum proof. Inherits [original finite Wilson acceptance](WILSON-FORMAL-ACCEPTANCE-20261120.md), PR #350, and the original endpoint inertia intervals recorded in the main README (hosted #44554506218). The physical Hilbert space has the original positive orbit metric W; H/J_E=K is self-adjoint in W. No new physical rows or eigenvalues are claimed.
+
+## A finite, exact-rational discrete frame
+Let l=69909429421/10^9, u=69909586556/10^9, L=69949264147/10^9, U=69949433884/10^9. The inherited first two energies obey l<e1<u and L<e2<U. The rational resolvent frame R=(I+K-lI)^(-1) exists on the complete physical finite matrix, is positive and W-self-adjoint, and commutes with K. It is a newly selected discrete Euclidean update rule, not the original Wilson transfer matrix and not a real-time unitary evolution. Its entries are rational for the original rational weighted matrix; they have not been explicitly assembled. Set r_j=1/(1+e_j-l), with r_1 largest. The full excited normalized frame contraction is exactly r_2/r_1. Endpoint comparisons give
+  1000000000/1040004463 < r_2/r_1 < 1000157135/1039834726 < 481/500.
+The lower endpoint exceeds 961/1000. These follow by monotonicity and integer cross multiplication. On the true vacuum orthogonal complement the norm of (R/r_1)^n is at most (481/500)^n for every integer n>=0. The normalized frame uses the actual vacuum eigenvalue; it need not be rational. Do not claim a rational eigenvalue or exact vacuum state from the certificate.
+
+For the original seven-loop Wilson observable O, let v=(I-P_1)O psi_1, with psi_1 W-normalized. The original accepted squared overlap with psi_2 exceeds w=17074763/10^12. The connected vacuum frame correlation C(n)=<v,(R/r_1)^n v>_W obeys
+  w*(961/1000)^n < C(n) <= ||v||_W^2*(481/500)^n
+for all integer n>=0. This proves a positive spectral decay rate per selected frame and nonzero first-excitation contribution, conditional only on the inherited accepted source/energy certificate. It is not a simulation or a claim of a uniform family bound.
+
+## Keep original Hamiltonian physics distinct
+The exact Euclidean frame exp[-tau(K-e1 I)] for tau>0 has excited ratio exp[-tau(e2-e1)]. For tau=1, exp[-(e2-e1)]<=1/(1+e2-e1)<481/500 by e^x>=1+x. This is the original Hamiltonian exponential frame, but not in general rational. The resolvent frame is an optional integer/rational-friendly spectral construction, not an identification with that exponential. A real-time discrete unitary frame has no norm contraction; energy gap must be inferred from its generator, not attenuation.
+
+## Scope and next acceptance
+A finite state matrix establishes the finite-model Hamiltonian and positive gap only within its specified group, geometry, metric and normalization. Continuous SU2 fixed-graph transfer, uniform volume/cutoff scaling and four-dimensional continuum axioms remain distinct. Use the finite matrix frame identity as a reference test for future Brown/CRT operator reconstruction, ensuring the full weighted physical space, nonzero Wilson overlap, and exact source error bounds are retained. Local exact integer endpoint cross multiplication passed; no new large matrix inversion, hosted replay or peer review performed in this round.
