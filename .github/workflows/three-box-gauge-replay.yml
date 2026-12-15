@@ -1,0 +1,38 @@
+name: Three-box gauge replay
+on:
+  pull_request:
+    paths:
+      - 'research/three-box/**'
+      - '.github/workflows/three-box-gauge-replay.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'research/three-box/**'
+      - '.github/workflows/three-box-gauge-replay.yml'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify original artifacts and regenerate all amplitudes
+        run: |
+          set -euo pipefail
+          cd research/three-box
+          sha256sum -c SHA256SUMS
+          python3 -I -X utf8 three_boxes_exact.py > /tmp/three_boxes_receipt.txt
+          cmp /tmp/three_boxes_receipt.txt three_boxes_receipt.txt
+          sha256sum -c SHA256SUMS
+          python3 -I -X utf8 three_box_gauge.py > three_box_gauge_receipt.txt
+          grep -Fx 'GAUSS|links=10|vertices=8|ambient=59049|physical=27|PASS' three_box_gauge_receipt.txt
+          grep -Fx 'UNITARY|729|PASS' three_box_gauge_receipt.txt
+          grep -Fx 'FREEZE|remote_complete_marginal=PASS|swap_inverse=PASS' three_box_gauge_receipt.txt
+          grep -Fx 'ROWS_SHA256|d638616d8dc7195996280f5d9188cf86555b1d8e13ee580cc7f9861a872134c2' three_box_gauge_receipt.txt
+          printf '%s\n' 'c1263c8cd52a1da74841a5935c32ae0d24721287a19c0ab44166bb67635ebfde  three_box_gauge_amplitudes.txt' 'e7ebaeaf7af9ce8e5fceedcce4053c495404c43a799fd875272265d845773507  three_box_gauge_receipt.txt' | sha256sum -c -
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: three-box-gauge-exact
+          path: research/three-box/three_box_gauge_*.txt
