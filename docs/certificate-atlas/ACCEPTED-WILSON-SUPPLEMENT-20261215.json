@@ -1,0 +1,120 @@
+{
+  "schema": "ym4-supplemental-acceptance-index-v1",
+  "date": "2026-12-15",
+  "source_repository": "JesseBrown1980/yang-mills-4-dimensional-continum-proof",
+  "policy": "Supplemental source-linked evidence, not new physical eigenvalues or promotions of continuum proof nodes. Candidate census independent frozen replay remains open. No original proof-node inventory or finite numerical record is changed.",
+  "continuum": "OPEN",
+  "records": [
+    {
+      "id": "BLOCKING:D3Q-CANDIDATE-CENSUS",
+      "title": "Corrected D3Q Hessian candidate census",
+      "target": "YM4-27S",
+      "status": "HOSTED_CANDIDATE_PASS",
+      "scope": "32/32 cells, 960/960 weighted positivity pieces; independent frozen replay and uniform background coercivity remain open.",
+      "pr": 224,
+      "source_commit": "3aea32005ecfaba1a2936c109ffcde6a879f3981",
+      "note": "NOTE-D3Q-CANDIDATE-CENSUS-COMPLETE-20261215.md",
+      "runs": [
+        49413817347,
+        49523375359
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/3aea32005ecfaba1a2936c109ffcde6a879f3981/docs/certificate-atlas/NOTE-D3Q-CANDIDATE-CENSUS-COMPLETE-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/224",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49413817347",
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49523375359"
+      ]
+    },
+    {
+      "id": "WILSON-SHELL:RADIAL-REFLECTION-CRT",
+      "title": "Radial CRT and microcanonical reflection",
+      "target": "YM4-Q08",
+      "status": "HOSTED_LOCAL_CONDITIONAL_PASS",
+      "scope": "960 fixed-field link checks, 35 integer coefficients, 140 modular residues; no Gibbs mixing bound.",
+      "pr": 223,
+      "source_commit": "e90cbc10a49453af63aa403b5aeada2f00d75cb7",
+      "note": "NOTE-WILSON-RADIAL-REFLECTION-20261215.md",
+      "runs": [
+        49576667030
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/e90cbc10a49453af63aa403b5aeada2f00d75cb7/docs/certificate-atlas/NOTE-WILSON-RADIAL-REFLECTION-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/223",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49576667030"
+      ]
+    },
+    {
+      "id": "WILSON-SHELL:FULL-CONDITIONAL-TENSOR",
+      "title": "Full-concentration conditional tensors",
+      "target": "YM4-Q08",
+      "status": "HOSTED_LOCAL_CONDITIONAL_PASS",
+      "scope": "560 tensor rows, 120 trace checks, 70 low/high overlaps; 24 same-law and 7 cross-complement pair controls.",
+      "pr": 225,
+      "source_commit": "91c0733721a77e20428adcf7746985ab5dfa685f",
+      "note": "NOTE-WILSON-FULL-CONDITIONAL-20261215.md",
+      "runs": [
+        49580343428
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/91c0733721a77e20428adcf7746985ab5dfa685f/docs/certificate-atlas/NOTE-WILSON-FULL-CONDITIONAL-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/225",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49580343428"
+      ]
+    },
+    {
+      "id": "WILSON-SHELL:PAIRED-COLOR",
+      "title": "Paired source and shell integration",
+      "target": "YM4-Q08",
+      "status": "HOSTED_LOCAL_CONDITIONAL_PASS",
+      "scope": "7500 covariance checks, 12 grouped variance checks, four fixed-flat negative controls; PR226 superseded by PR227.",
+      "pr": 227,
+      "source_commit": "5a6939ebc0174926556ed4764c6b0ba936cca370",
+      "note": "NOTE-WILSON-PAIRED-COLOR-20261215.md",
+      "runs": [
+        49582117897
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/5a6939ebc0174926556ed4764c6b0ba936cca370/docs/certificate-atlas/NOTE-WILSON-PAIRED-COLOR-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/227",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49582117897"
+      ]
+    },
+    {
+      "id": "WILSON-SHELL:CLIPPED-RB-BUDGET",
+      "title": "Certified paired Gibbs error budget",
+      "target": "YM4-Q08",
+      "status": "HOSTED_CONDITIONAL_BOUND_PASS",
+      "scope": "900 paired atoms, 144 conditional blocks; tail <2^-80 at T=128 under imported rarity theorem; TV contribution <=32768 delta. Actual Gibbs expectation open.",
+      "pr": 227,
+      "source_commit": "5a6939ebc0174926556ed4764c6b0ba936cca370",
+      "note": "NOTE-WILSON-CLIPPED-RB-BUDGET-20261215.md",
+      "runs": [
+        49582118019
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/5a6939ebc0174926556ed4764c6b0ba936cca370/docs/certificate-atlas/NOTE-WILSON-CLIPPED-RB-BUDGET-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/227",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49582118019"
+      ]
+    },
+    {
+      "id": "WILSON-SHELL:ADJACENT-PAIR",
+      "title": "Interacting adjacent Wilson link pair",
+      "target": "YM4-Q08",
+      "status": "HOSTED_FIXED_COMPLEMENT_PASS",
+      "scope": "18 aligned cases including eight non-flat complements at production beta, four weak-coupling rational cases (three noncollinear). General noncollinear production integral remains open.",
+      "pr": 228,
+      "source_commit": "c72cce03809cbefb837046c2974338de0494a7f7",
+      "note": "NOTE-WILSON-ADJACENT-PAIR-20261215.md",
+      "runs": [
+        49585078184
+      ],
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/c72cce03809cbefb837046c2974338de0494a7f7/docs/certificate-atlas/NOTE-WILSON-ADJACENT-PAIR-20261215.md",
+      "pr_url": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/228",
+      "workflow_urls": [
+        "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/actions/runs/49585078184"
+      ]
+    }
+  ],
+  "atlas_repository": "JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C"
+}
