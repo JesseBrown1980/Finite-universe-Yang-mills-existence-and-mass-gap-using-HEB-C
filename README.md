@@ -1,5 +1,10 @@
 # Finite-universe Yang–Mills with HEB-C
 
+## December 16 — companion harmonic coercivity and research reconciliation
+
+[Companion certificate register](docs/certificate-atlas/COMPANION-HARMONIC-RESEARCH-20261216.md). Companion 4D leading-order harmonic research: exact formal lower bound C_h >= 10.310612, signed path census, complete 1,070,640-coefficient stencil reconstruction, local 13/13 all-colour inequalities at one rational vertex, and conditional continuous angular region at C_h=11 with radius refined to 1/8267. Global upper bound, uniform nonlinear coercivity, physical Gibbs contraction, multiscale transfer and continuum mass gap remain OPEN. These are separate 4D research records, not additional finite S3 spectral measurements or a new fixed-graph SU2 gap. [Finite PR #369](https://github.com/JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C/pull/369) merged after 4/4 hosted checks; [4D PR #247](https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/247) merged after 9/9. Companion [PR #248](https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/pull/248) records harmonic research, with new atlas updates awaiting fresh checks. No changes to original finite acceptance or original atlas measurements.
+
+
 ## December 15 — physical quantum frame bridge (supplement)
 
 [Cross-repository evidence and scope](docs/certificate-atlas/NOTE-PHYSICAL-QUANTUM-FRAME-BRIDGE-20261215.md): accepted Gaussian joint matrix and seven-mode circuit; new full fixed-graph continuous SU(2) real-time replay candidate, with certified Taylor state error <=8271/10^12. No six-class physical embedding or continuum promotion. Hosted replay and independent review pending for physical candidate.

@@ -1,0 +1,28 @@
+{
+  "schema": "FINITE_COMPANION_HARMONIC_SUPPLEMENT_V1",
+  "date": "2026-12-16",
+  "scope": "Companion research only; existing finite measurements and proof acceptance unchanged",
+  "records": [
+    {
+      "id": "HARMONIC-LOWER",
+      "status": "HOSTED_EXACT_FORMAL_LOWER_WITNESS",
+      "bound": "10310612/1000000",
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/86a4f514ce2920c4f91825c44b78e78efb340341/reviews/53-HARMONIC-MAGNETIC-SLOPE-2026-12-16.md"
+    },
+    {
+      "id": "HARMONIC-STENCIL",
+      "status": "LOCAL_INTEGER_REPLAY",
+      "coefficients": 1070640,
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/86a4f514ce2920c4f91825c44b78e78efb340341/reviews/56-PACKED-HARMONIC-REPLAY-20261216.md"
+    },
+    {
+      "id": "HARMONIC-REGIONAL",
+      "status": "LOCAL_CONDITIONAL_INHERITED_ENVELOPE",
+      "coefficient": 11,
+      "radius": "1/8267",
+      "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/16a707d2bd450031e373d6f32496f06924c95ff3/docs/certificate-atlas/NOTE-HARMONIC-RESEARCH-RECONCILIATION-20261216.md"
+    }
+  ],
+  "proof_promotion": "NONE",
+  "continuum_mass_gap": "OPEN"
+}
