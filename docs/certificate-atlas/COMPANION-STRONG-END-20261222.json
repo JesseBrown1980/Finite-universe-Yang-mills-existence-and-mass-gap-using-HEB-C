@@ -39,5 +39,15 @@
   "verifier": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/bfded556babd3376b8c22184a383e6594cb977eb/tests/test_ym4_strong_end_chain.py",
   "review": "AI audit; owner read of rank 2 and the Review 72 note; no external review",
   "proof_promotion": "NONE",
-  "continuum_mass_gap": "OPEN"
+  "continuum_mass_gap": "OPEN",
+  "corrected_edition": {
+    "four_d_pr": 296,
+    "four_d_merge": "148de257c01367fb1d13eebaffc665f629ca832f",
+    "metatagging_pr": 24,
+    "page6_coefficient": "125_to_150",
+    "variance_budget_17_50_lt": "5123980448/10^12",
+    "cap": "13/2500",
+    "changed": "four variance ceilings only",
+    "source": "https://github.com/JesseBrown1980/yang-mills-4-dimensional-continum-proof/blob/148de257c01367fb1d13eebaffc665f629ca832f/docs/certificate-atlas/YM4-COMPARISON72-CORRECTED-20261222.pdf"
+  }
 }
